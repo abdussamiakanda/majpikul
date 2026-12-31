@@ -1,0 +1,244 @@
+# The Academia page, section by section
+
+intro: Education, teaching, laboratory skills, and the schools, workshops, and awards along the way.
+sections:
+  - type: entries
+    title: Education
+    entries:
+      - title: Ph.D. in Physics
+        place: University of Rhode Island
+        link: https://www.uri.edu/
+        dates: Sep 2024 – Present
+        details: Department of Physics, Kingston, RI 02881, USA
+      - title: Master of Science in Physics (Thesis)
+        place: Colorado State University
+        link: https://www.colostate.edu/
+        dates: Aug 2022 – Aug 2024
+        details: Department of Physics, Fort Collins, CO 80523, USA
+      - title: Master of Science in Physics (Thesis)
+        place: Khulna University
+        link: https://ku.ac.bd
+        dates: Nov 2020 – Jun 2022
+        details: Physics Discipline, Khulna 9208, Bangladesh
+      - title: Bachelor of Science in Physics
+        place: Khulna University
+        link: https://ku.ac.bd
+        dates: Jan 2016 – Aug 2020
+        details: Physics Discipline, Khulna 9208, Bangladesh
+      - title: Higher Secondary Certificate in Science
+        place: Cantonment College, Jessore
+        dates: Aug 2013 – Jul 2015
+        details: Board of Intermediate and Secondary Education, Jessore 7501, Bangladesh
+      - title: Secondary School Certificate
+        place: Shailkupa Pilot High School
+        dates: Jan 2011 – May 2013
+        details: Board of Intermediate and Secondary Education, Shailkupa 7320, Bangladesh
+  - type: entries
+    title: Work experience
+    entries:
+      - title: Graduate Teaching Assistant
+        place: University of Rhode Island
+        link: https://web.uri.edu/physics/
+        dates: Sep 2024 – Present
+        details: Department of Physics, Kingston, RI 02881, USA
+      - title: Graduate Research Student
+        place: Nanomagnetism Group, Colorado State University
+        link: https://www.physics.colostate.edu/about/people/kristen-buchanan/
+        dates: Jun 2023 – Aug 2024
+        details: |-
+          P.I. Prof. Kristen Buchanan
+          Department of Physics, Fort Collins, CO 80523, USA
+      - title: Graduate Teaching Assistant
+        place: Colorado State University
+        link: https://www.physics.colostate.edu
+        dates: Aug 2022 – Aug 2024
+        details: Department of Physics, Fort Collins, CO 80523, USA
+      - title: Science Educator
+        place: Little Shop of Physics
+        link: https://www.lsop.colostate.edu/
+        dates: Sep 2023 – Aug 2024
+        details: College of Natural Sciences, Colorado State University
+      - title: Research Assistant
+        place: Spintronics Research Group, Khulna University
+        link: https://spintronics.netlify.app/
+        dates: Jan 2019 – Jul 2022
+        details: |-
+          P.I. Dr. Md. Torikul Islam
+          Physics Discipline, Khulna 9208, Bangladesh
+      - title: Co-founder and Instructor
+        place: Fermion Physics Club
+        dates: Jan 2019 – Present
+        details: Physics Discipline, Khulna University, Khulna 9208, Bangladesh
+      - title: Instructor and Khulna Section Head
+        place: Community of Physics
+        dates: Jul 2017 – Apr 2019
+        details: Dhaka 1207, Bangladesh
+      - title: Organizer, Khulna Divisional Round
+        place: Bangladesh Physics Olympiad
+        link: https://www.bdpho.org
+        dates: Oct 2016 – Dec 2018
+  - type: skills
+    title: Experimental skills
+    skills:
+      - short: CARS
+        name: Coherent Anti-Stokes Raman Scattering
+      - short: NV
+        name: Nitrogen-Vacancy Center (in diamond)
+      - short: BLS
+        name: Brillouin Light Scattering Spectroscopy
+      - short: VSM
+        name: Vibrating Sample Magnetometer
+  - type: table
+    title: Software
+    rows:
+      - label: Micromagnetic simulation
+        text: MuMax3, OOMMF
+      - label: Programming
+        text: MATLAB, Python, LabVIEW, Mathematica, C, LaTeX
+      - label: Data analysis and plotting
+        text: OriginLab
+      - label: Graphics
+        text: Adobe Illustrator
+      - label: Office
+        text: Word, Excel, PowerPoint
+      - label: Web
+        text: HTML, WordPress
+  - type: entries
+    title: Funded projects
+    entries:
+      - title: Ultrafast vibrational energy loss and dephasing in energetic molecular crystals
+        place: United States Air Force Office of Scientific Research
+        dates: May 2025 – Present
+      - title: Voltage-tuned, topologically-protected magnon states for low-loss microwave devices and circuits
+        place: National Science Foundation
+        dates: May 2023 – Aug 2024
+      - title: Recycling of the waste heat (generated in electric device) as a thermal gradient to induce magnetization reversal of magnetic nanoparticle
+        place: Ministry of Science and Technology (MOST)
+        dates: Jan 2020 – Jan 2022
+        details: Grant No. 440 EAS
+      - title: Domain wall dynamics in magnetic nanowire under thermal gradient
+        place: Grants for Advanced Research in Education (GARE), Bangladesh Bureau of Educational Information and Statistics (BANBEIS)
+        dates: Dec 2019 – Dec 2021
+        details: Grant No. SD201997
+      - title: Recycling of the byproduct Joule heat in order to induce magnetization reversal of the magnetic nanoparticle
+        place: Research Grants Program (RGP), Khulna University Research Cell
+        dates: Sep 2019 – Dec 2020
+        details: Grant No. KU/RC-04/2000-232
+  - type: entries
+    title: Summer schools
+    entries:
+      - title: 2023 Principles and Applications of Symmetry in Magnetism
+        link: https://magnetics.colostate.edu/pasm2023
+        dates: Jul 10 – 14, 2023
+        details: |-
+          Program chair: Prof. Hua Chen
+          Colorado State University, Fort Collins, USA
+      - title: 2021 ESpinRed School on Spintronics
+        link: http://espinred.unizar.es/2021-espinred-school-on-spintronics
+        dates: May 17 – 31, 2022
+        details: |-
+          Organizer: Dr. Fernando Bartolomé, INMA, CSIC – University of Zaragoza
+          Spanish Network on Spintronics, Spain
+      - title: Spring College on the Physics of Complex Systems
+        link: https://indico.ictp.it/event/9442/overview
+        dates: Feb 22 – Mar 20, 2021
+        details: 'Organizer: Prof. Matteo Marsili, ICTP, Trieste, Italy'
+      - title: Solid State Physics in Quarantine
+        link: https://moodle.ictp.it/moodle/course/info.php?id=72
+        dates: Apr 16 – May 29, 2020
+        details: Conducted by Prof. Sandro Scandolo, ICTP, Trieste, Italy
+      - title: 'Group project: Game Theory of Panic and Trust'
+        dates: Mar 19 – May 29, 2020
+        details: |-
+          With Narges Fardnia, Mahdiye Ebrahimi, and Marcos Espinosa Curtas
+          Spring College on the Physics of Complex Systems, ICTP, Trieste, Italy
+  - type: entries
+    title: Workshops and seminars
+    entries:
+      - title: 2023 Around-the-Clock Around-the-Globe Magnetics Conference (AtC-AtG)
+        link: https://ieeemagnetics.org/event/conference/around-clock-around-globe-magnetics-conference-1
+        dates: Sep 27, 2023
+        details: 'Organizer: Cody Alexander Trevillian, OU, USA'
+      - title: The 9th Front Range Advanced Magnetics Symposium (FRAMS)
+        link: https://sites.google.com/view/the9thframsatdu/home
+        dates: Sep 16, 2023
+        details: 'Organizer: Prof. Xin Fan, Department of Physics & Astronomy, University of Denver, USA'
+      - title: The 2021 Around-the-Clock Around-the-Globe Magnetics Conference
+        link: https://ieeemagnetics.org/conferences/atc-atg-conference/atc-atg-2021
+        dates: Aug 24, 2021
+        details: 'Organizer: Christina Psaroudaki, Caltech, USA'
+      - title: 2D Materials for Spin-Orbitronics
+        link: https://indico.ictp.it/event/9607/
+        dates: May 3 – 5, 2021
+        details: 'Organizer: Prof. Nadia Binggeli, ICTP, Trieste, Italy'
+      - title: Mumax3 Workshop
+        link: https://mumax.ugent.be/mumax3-workshop
+        dates: Aug 31 – Sep 14, 2020
+        details: |-
+          Instructed by Dr. Jonathan Leliaert and Dr. Jeroen Mulkers
+          DyNaMat group, Ghent University, Belgium
+      - title: SPICE-SPIN+X Seminars
+        link: https://www.spice.uni-mainz.de/spice-spinx-online-seminars
+        dates: Jul 21, 2020 – Present
+        details: Organized by Prof. Jairo Sinova, Johannes Gutenberg University of Mainz, Germany
+      - title: OOMMF Tutorial Series
+        link: https://math.nist.gov/oommf/oommf_tutorial/tutorial.html
+        dates: May 21 – Jun 9, 2020
+        details: Instructed by Dr. Michael Donahue (NIST), USA
+      - title: Online Spintronics Seminar Series
+        link: https://www.spintalks.org/home
+        dates: Mar 27, 2020 – Present
+        details: Organized by Prof. Kirill Belashchenko (UNL) and Prof. Xin Fan (DU), USA
+  - type: entries
+    title: Awards
+    entries:
+      - title: Best Paper Award
+        place: International Conference on STEM and the Fourth Industrial Revolution, 2022
+        dates: Jul 3, 2022
+      - title: Islami Bank Bangladesh Limited Scholarship Program (Graduation Level)
+        dates: Jul 2016 – Jul 2020
+        details: Registration No. 693
+      - title: Khulna University Merit Scholarship
+        dates: Jul 2016
+        details: 'Merit position: 163'
+      - title: Secondary School Certificate Scholarship
+        place: Board of Intermediate and Secondary Education, Jashore
+        dates: Jul 2013 – Jul 2015
+      - title: Junior School Certificate Scholarship
+        place: Board of Intermediate and Secondary Education, Jashore
+        dates: Jan 2011 – Jan 2013
+  - type: entries
+    title: Field work
+    entries:
+      - title: Cox’s Bazar Radar Station
+        dates: Jan 28 – 31, 2020
+        details: |-
+          Weather radar, weather forecasting, data imaging process
+          Cox’s Bazar, Bangladesh
+      - title: Bangladesh Meteorological Department
+        dates: Jan 25 – 27, 2020
+        details: |-
+          Stevenson screen box, evaporation pan, thermograph, rain gauge, barometer, anemometer, and weather vane
+          Cox’s Bazar, Bangladesh
+  - type: entries
+    title: Activities
+    entries:
+      - title: Promotion Head
+        place: Podium Khulna University
+        dates: Jan 2017 – Jun 2018
+        details: Student skill development organization
+      - title: Volunteer
+        place: Bangladesh Youth Environmental Initiative (BYEI)
+        dates: Mar 2016 – Apr 2018
+      - title: Member
+        place: Bangladesh Science Society
+        dates: Jan 2016 – Jun 2017
+  - type: table
+    title: Languages
+    rows:
+      - label: Bengali
+        text: Native
+      - label: English
+        text: Proficient
+      - label: German
+        text: A1 equivalent, Modern Language Center, Khulna University, Jan – Jun 2019

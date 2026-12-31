@@ -1,0 +1,372 @@
+/*
+ * Vermilion marks energy in the molecules and cobalt marks energy in the lattice.
+ * The four --pulse-* colours follow the order of their frequencies in CARS:
+ * Stokes is the reddest, anti-Stokes the bluest. --field-* never change by theme.
+ */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #f1f2f6;
+  --ink: #10121c;
+  --muted: #565b70;
+  --line: #d8dae4;
+  --cold: #2b3bff;
+  --hot: #c93408;
+  --atom-core: #8b93b3;
+  --atom-outer: #dfe2ec;
+  --atom-cold: #2b3bff;
+  --pulse-stokes: #d81e3a;
+  --pulse-pump: #e08600;
+  --pulse-probe: #0b9a6d;
+  --pulse-signal: #5a2bff;
+  --field-hot: #ff4a1c;
+  --field-cold: #2b3bff;
+  --field-dark: #0b0c14;
+
+  --display: 'Anybody Variable', 'Arial Narrow', sans-serif;
+  --text: 'Instrument Sans Variable', system-ui, sans-serif;
+  --serif: 'STIX Two Text Variable', 'Times New Roman', serif;
+
+  --gutter: clamp(18px, 4.4vw, 72px);
+  --header: 64px;
+  --sweep: cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0c14;
+  --panel: #171926;
+  --ink: #f3f4f9;
+  --muted: #a4a9bf;
+  --line: #2c2f42;
+  --cold: #97a1ff;
+  --hot: #ff7d57;
+  --atom-core: #4b5273;
+  --atom-outer: #8d95b5;
+  --atom-cold: #5767ff;
+  --pulse-stokes: #ff5470;
+  --pulse-pump: #ffb43a;
+  --pulse-probe: #3fe0a8;
+  --pulse-signal: #a58bff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  scroll-padding-top: calc(var(--header) + 24px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 17px/1.6 var(--text);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--cold);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cold);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+::selection {
+  background: var(--field-hot);
+  color: var(--field-dark);
+}
+
+.section {
+  padding: clamp(72px, 10vw, 152px) var(--gutter);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.math {
+  font-family: var(--serif);
+  font-style: italic;
+}
+
+.lead {
+  font: 400 clamp(22px, 2.1vw, 31px) / 1.38 var(--serif);
+  text-wrap: pretty;
+}
+
+.heading {
+  font: 700 clamp(30px, 3.9vw, 60px) / 1.04 var(--display);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+/* Text that stretches inside a slot sized by a hidden copy at full width. */
+.stretch {
+  display: inline-grid;
+  white-space: nowrap;
+}
+
+.stretch > *,
+.stretch::after {
+  grid-area: 1 / 1;
+  justify-self: start;
+}
+
+.stretch::after {
+  content: attr(data-text);
+  visibility: hidden;
+  font-stretch: var(--to, 100%);
+}
+
+.stretch > span {
+  font-stretch: var(--from);
+  transition: font-stretch 0.8s cubic-bezier(0.2, 0.9, 0.25, 1);
+}
+
+:is(.is-wide, a:hover, .publication:hover time, .lab-skills li:hover) .stretch > span {
+  font-stretch: var(--to);
+}
+
+.wave-title {
+  font: 800 clamp(48px, 10vw, 168px) / 0.95 var(--display);
+  font-kerning: none;
+  letter-spacing: -0.03em;
+  cursor: default;
+}
+
+.wave-title b,
+.wave-title i {
+  font-weight: inherit;
+  font-style: normal;
+}
+
+.wave-title i {
+  display: inline-block;
+}
+
+.arrow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 calc(50% + 0.85em) / 100% 1px no-repeat;
+  transition: background-size 0.45s var(--sweep);
+}
+
+.arrow-link svg {
+  transition: transform 0.35s var(--sweep);
+}
+
+.arrow-link:hover {
+  background-size: 0 1px;
+}
+
+.arrow-link:hover svg {
+  transform: translateX(6px);
+}
+
+.icon-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 19px;
+  transition: background 0.2s;
+}
+
+.icon-button span {
+  display: grid;
+}
+
+.icon-button:hover {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.button {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 22px;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+  transition: background 0.2s, color 0.2s;
+}
+
+.button:hover {
+  background: var(--field-hot);
+  color: var(--field-dark);
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 30;
+  top: 8px;
+  left: 8px;
+  padding: 10px 16px;
+  background: var(--ink);
+  color: var(--bg);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* Page changes cross-fade. A theme flip sweeps a pulse of light across the page. */
+.site-header {
+  view-transition-name: header;
+}
+
+::view-transition-old(root) {
+  animation: page-out 0.18s ease both;
+}
+
+::view-transition-new(root) {
+  animation: page-in 0.42s 0.08s ease both;
+}
+
+@keyframes page-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+.light-sweep {
+  display: none;
+}
+
+.theme-wipe .site-header {
+  view-transition-name: none;
+}
+
+.theme-wipe .light-sweep {
+  display: block;
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 24vw;
+  background: linear-gradient(90deg, transparent, var(--field-cold) 26%, var(--field-hot) 74%, transparent);
+  view-transition-name: light-sweep;
+}
+
+.theme-wipe::view-transition-old(root) {
+  animation: none;
+}
+
+.theme-wipe::view-transition-new(root) {
+  animation: wipe 1s var(--sweep) both;
+}
+
+.theme-wipe::view-transition-group(light-sweep) {
+  animation: light-sweep 1s var(--sweep) both;
+}
+
+.theme-wipe::view-transition-old(light-sweep) {
+  display: none;
+}
+
+.theme-wipe::view-transition-new(light-sweep) {
+  animation: none;
+}
+
+@keyframes wipe {
+  from {
+    clip-path: inset(0 112% 0 0);
+  }
+  to {
+    clip-path: inset(0 -12% 0 0);
+  }
+}
+
+@keyframes light-sweep {
+  from {
+    transform: translateX(-24vw);
+  }
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

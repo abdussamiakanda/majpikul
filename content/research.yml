@@ -1,0 +1,116 @@
+# The Research page
+
+intro: 'Now: ultrafast vibrations in energetic crystals. Before: spin waves in garnet strips, and chirped pulses that turn nanomagnets over.'
+projects:
+  - menu_name: Vibrational relaxation
+    title: Ultrafast vibrational energy relaxation in energetic materials
+    authors: M. A. Jafar Pikul and Feruz Ganikhanov
+    places: Department of Physics, University of Rhode Island, Kingston
+    text: |-
+      This research investigates vibrational energy decay and dephasing mechanisms in energetic materials, including molecular and inorganic crystals. In these materials, external perturbations such as impact or shock deposit energy into the lattice and molecular vibrations, which are rapidly redistributed among vibrational modes. Understanding this ultrafast energy flow is critical for elucidating the fundamental response of energetic materials under extreme conditions.
+
+      To probe these dynamics, we will employ a specially designed three-color, time-domain Coherent Anti-Stokes Raman Scattering (CARS) spectroscopy technique. This method enables direct measurements of vibrational relaxation with sub-120 fs temporal resolution. The approach provides broadband spectral access from approximately 40 cm⁻¹ to 3100 cm⁻¹, allowing simultaneous investigation of low-frequency lattice modes and high-frequency molecular vibrations.
+    animation: laser pulses
+    animation_captions: Schematic of time-domain CARS. Two pulses set the molecules vibrating, and a delayed probe reads how much of that motion is left.
+  - menu_name: Spin wave dispersion
+    title: Spin wave dispersion relation calculations using micromagnetic simulations
+    authors: Jafar Pikul, Mitchell Swyt, Lia Compton, and Kristen S. Buchanan
+    places: Department of Physics, Colorado State University, Fort Collins
+    text: |-
+      This study investigates how spin waves, also known as magnons, travel in magnetic microstrips made of Yttrium Iron Garnet (YIG) using micromagnetic simulations. Spin waves show promise for signal processing, logic operation, and filtering in the fields of spintronics and magnonics, and this is currently an active and interesting area of study. The dispersion relation describes how the frequency of a wave is related to its wavenumber in any given medium and is key to understanding how waves will behave, whether they are electromagnetic waves, acoustic waves, water waves, or magnetic (spin) waves.
+
+      In magnetic materials, spin wave dispersion relations can be tuned by varying the static magnetic field magnitude and angle, and by varying the magnetic film thickness and sample size. The characteristics of the antenna are also an important consideration. Analytical theories for spin wave dispersion relations exist, but for microstrips the analytical theories are restricted to high symmetry configurations. Here we use micromagnetic simulations and a Fast Fourier Transform (FFT) approach to calculate spin wave dispersion relations for lower symmetry directions and to visualize the propagation of antenna-generated spin waves. This is a powerful approach that will improve our understanding of how to leverage the rich behavior of waves in magnetic materials for applications.
+    animation: dispersion dial
+    animation_captions: Turn the field to step through the simulated YIG dispersion relations. The original figure is below.
+    figures:
+      - image: /images/fig-antenna-model.webp
+        caption: Schematic diagram of the model.
+      - image: /images/fig-dispersion.webp
+        caption: YIG dispersion relation for various static field directions. Grid size = 4096 × 128 × 1, cell = 10 × 10 × 10 nm³, H_stat = 0.087 T, and f_c = 15 GHz.
+    link:
+      label: See the poster
+      url: https://doi.org/10.13140/RG.2.2.23387.75047
+  - menu_name: Hysteresis in Pt/Co/SiO₂
+    title: Measuring hysteresis loop and saturation magnetization for a Pt/Co/SiO₂ sample
+    authors: Jafar Pikul, Mitchell Swyt, Lia Compton, and Kristen S. Buchanan
+    places: Department of Physics, Colorado State University, Fort Collins
+    text: The Pt/Co/SiO₂ sample demonstrates remarkable magnetic characteristics, with distinct in-plane and out-of-plane anisotropies. Using hysteresis loop measurements, we gained a deeper understanding of its coercivity and magnetic orientation. By graphing the magnetic moment against its field and incorporating standard deviation for precision, we unveiled the sample’s nuanced magnetic behavior, and analyzing how saturation magnetization varies with temperature provided insights into the thermal influences on its magnetic alignment.
+    figures:
+      - image: /images/fig-vsm.webp
+        caption: Vibrating Sample Magnetometer (VSM), Analytical Resources Core (ARC), CSU.
+        photograph: true
+      - image: /images/fig-hysteresis.webp
+        caption: In-plane measurement at a temperature of 10 K.
+  - menu_name: Switching at finite temperature
+    title: Thermal effect on microwave pulse-driven magnetization switching of Stoner particle
+    authors: S. Chowdhury, M. A. S. Akanda, M. A. J. Pikul, M. T. Islam, and Tai Min
+    places: |-
+      Physics Discipline, Khulna University, Bangladesh
+      Department of Physics, Colorado State University, Fort Collins
+      Center for Spintronics and Quantum Systems, Xi’an Jiaotong University
+    text: |-
+      We investigate the cosine-chirped microwave pulse (cosine CMP)-driven magnetization switching of a nanoparticle or Stoner particle at a finite temperature in the framework of the stochastic Landau–Lifshitz–Gilbert equation. Numerical results reveal that the ultrafast and efficient magnetization switching is robust even at room temperature, and hence we estimate the maximal temperature at which the magnetization switching is still valid. The maximal temperature increases with the enlargement (by increasing cross-sectional area) of the nanoparticle volume to a certain value, and afterward, the maximal temperature decreases with the further increment of the nanoparticle size.
+
+      Initially, the shape anisotropy (approximated by the easy-plane) coefficient does not become dominant, although the Stoner particle volume increases, which plays a role in increasing thermal stability (maximal temperature), and later the shape anisotropy field becomes dominant, which opposes the uniaxial anisotropy, i.e., reduces the energy barrier, which reduces the maximal temperature. For smaller volumes, the parameters of cosine CMP show a decreasing trend with temperature. The initial frequency requirement significantly decreases with shape anisotropy. Therefore, these findings might be useful to realize cosine CMP-driven fast and energy-efficient magnetization switching in device applications.
+    figures:
+      - image: /images/fig-cosine-chirp.webp
+        caption: (a) A single domain nanoparticle with in-plane orthogonal microwave field components at finite temperature, where m denotes the direction of magnetization. (b) Time-dependent frequency outline for cosine CMP from +f₀ to −f₀.
+    link:
+      label: Read in Physica Scripta
+      url: https://iopscience.iop.org/article/10.1088/1402-4896/ad1706
+  - menu_name: Domain walls in nanowires
+    title: Role of shape anisotropy on thermal gradient-driven domain wall dynamics in magnetic nanowires
+    authors: M. T. Islam, M. A. S. Akanda, F. Yesmin, M. A. J. Pikul, and J. M. T. Islam
+    places: |-
+      Physics Discipline, Khulna University, Bangladesh
+      Center for Spintronics and Quantum Systems, Xi’an Jiaotong University
+      Department of Physics, Colorado State University, Fort Collins
+    text: |-
+      In this study, we explore magnetic domain wall (DW) dynamics in uniaxial and biaxial nanowires under a thermal gradient (TG). Our results show that in both types, the DW moves towards the hotter region. In the uniaxial variant, the DW advances with a plane rotation, while in the biaxial version, we observe the Walker breakdown phenomenon. This behavior stems from magnonic angular momentum transfer.
+
+      The biaxial nanowire’s hard anisotropy adds torque, increasing DW speed compared to the uniaxial, but initially slows DW rotation. Damping effects also play a role, leading to some counterintuitive DW velocities due to the influence of standing spin waves. These insights could enhance the design of spintronic devices like racetrack memory.
+    figures:
+      - image: /images/fig-nanowire.webp
+        caption: Nanowires (both uniaxial and biaxial) featuring a central head-to-head DW under the thermal gradient ∇ₓT. Blue indicates the cooler area, while red denotes the hotter region.
+    link:
+      label: Read in Modern Physics Letters B
+      url: https://www.worldscientific.com/doi/10.1142/S0217984923500136
+  - menu_name: Shape anisotropy
+    title: Shape anisotropy effect on magnetization reversal induced by linear down chirp pulse
+    authors: Z. K. Juthy, M. A. J. Pikul, M. A. S. Akanda, and M. T. Islam
+    places: Physics Discipline, Khulna University, Bangladesh
+    text: We examined how shape anisotropy affects magnetization reversal in nanoparticles using a down-chirp microwave field pulse (DCMP). Our numerical analysis, rooted in the Landau–Lifshitz–Gilbert equation, shows that increased shape anisotropy reduces the microwave parameters of DCMP and shortens reversal time. This is due to the counteraction between shape and magnetocrystalline anisotropies, lowering the energy barrier. Optimal damping exists for the fastest magnetization reversal, and simultaneous use of spin-polarized current further reduces the microwave amplitude needed. These insights suggest a route for quick and energy-efficient data storage solutions.
+    figures:
+      - image: /images/fig-linear-chirp.webp
+        caption: (a) Unit vectors m (free layer) and p (fixed layer) in a nanoparticle influenced by a linear down-chirp microwave field and an electric current. (b) The frequency profile displays the linear down-chirp from +f₀ to −f₀.
+    link:
+      label: Read in Physica B
+      url: https://doi.org/10.1016/j.physb.2022.413671
+  - menu_name: Cosine chirp reversal
+    title: Fast magnetization reversal of a magnetic nanoparticle induced by cosine chirp microwave field pulse
+    authors: M. T. Islam, M. A. S. Akanda, M. A. J. Pikul, and X. S. Wang
+    places: |-
+      Physics Discipline, Khulna University, Bangladesh
+      School of Physics and Electronics, Hunan University, Changsha
+    text: We studied the magnetization reversal in single-domain magnetic nanoparticles using a circularly polarized cosine chirp microwave pulse (CCMP). Based on the Landau–Lifshitz–Gilbert equation, results show that CCMP enables faster and more energy-efficient magnetization reversal compared to the linear down-chirp microwave pulse because its frequency change closely matches the magnetization precession frequency. Enhancing easy-plane shape anisotropy can further reduce the needed microwave parameters of CCMP. Additionally, an optimal Gilbert damping exists for swift magnetization reversal. Our research paves the way for efficient and affordable memory devices.
+    animation: chirp comparison
+    animation_captions: |-
+      The magnetization reversal takes a longer time when applied to the linear microwave chirp pulse.
+      However, with the right cosine down chirp pulse, magnetization reverses quickly.
+    link:
+      label: 'Read in J. Phys.: Condens. Matter'
+      url: https://iopscience.iop.org/article/10.1088/1361-648X/ac3f66/meta
+  - menu_name: Thermally assisted reversal
+    title: Thermally assisted magnetization reversal of a magnetic nanoparticle driven by a down-chirp microwave field pulse
+    authors: M. T. Islam, M. A. J. Pikul, and X. S. Wang
+    places: |-
+      Physics Discipline, Khulna University, Bangladesh
+      School of Physics and Electronics, Hunan University, Changsha
+    text: We explored the impact of finite temperature on magnetization reversal in magnetic nanoparticles induced by a linear down-chirp microwave field pulse (DCMWP), based on the stochastic Landau–Lifshitz–Gilbert equation. As temperature increases, individual controlling parameters of DCMWP (amplitude, chirp rate, or initial frequency) decrease when the other two remain constant. This behavior can be attributed to the increasing energy barrier from anisotropy with system volume and the decline in effective magnetization with rising temperature. Our findings suggest a path to efficient magnetization reversal over a broad temperature range, offering valuable insights for practical applications.
+    animation: thermal films
+    animation_captions: |-
+      Finite temperature (300 K)
+      Finite temperature (300 K) and microwave field pulse
+    link:
+      label: Read in J. Magn. Magn. Mater.
+      url: https://doi.org/10.1016/j.jmmm.2021.168174

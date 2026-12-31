@@ -1,0 +1,49 @@
+# Text on the home page
+
+intro: Ph.D. student in physics at the University of Rhode Island. I study how vibrational energy moves and fades in energetic crystals, using ultrafast laser spectroscopy. Before that, I worked on spin waves and nanomagnets.
+crystal_note: A simplified crystal of {molecules} molecules, solved live. Laser pulses set them vibrating, in red, then the energy drains into the lattice, in blue.
+portrait:
+  image: /images/portrait.webp
+  description: Portrait of Md Abu Jafar Pikul
+greeting: Hi there!
+summary: I am Md Abu Jafar Pikul, a Ph.D. student in the Department of Physics at the University of Rhode Island, where I work on ultrafast vibrational energy relaxation in energetic materials. I received my M.S. in Physics from Colorado State University, where I conducted research in the Nanomagnetism Group led by Dr. Kristen Buchanan.
+about: |-
+  My research at Colorado State focused on nanomagnetism and magnonics, with emphasis on spin wave dynamics, micromagnetic modeling, and magnetic thin-film systems. I studied spin wave propagation and dispersion, antenna-based excitation mechanisms, magnetic field orientation effects, and symmetry dependent behavior in patterned magnetic microstructures.
+
+  I earned both my bachelor’s and master’s degrees in Physics from Khulna University, Bangladesh, where I worked with Dr. Torikul Islam. My research focused on spintronics and magnetization dynamics in nanoscale magnetic systems, including thermally assisted magnetization reversal, shape anisotropy, microwave pulse driven switching in magnetic nanoparticles, and thermal gradient driven domain wall motion in magnetic nanowires.
+
+  As a Graduate Teaching Assistant at the University of Rhode Island and Colorado State University, I taught and mentored over 100 undergraduate students each semester. My responsibilities include leading laboratory sessions, grading assignments, holding office hours to clarify course concepts, and proctoring examinations.
+research:
+  - title: Vibrational energy in energetic crystals
+    text: Impact or shock drops energy into a crystal, and its vibrations rapidly pass that energy around. The aim is to follow the decay directly, using three-color, time-domain CARS spectroscopy with sub-120 fs resolution.
+    label: Current research, University of Rhode Island
+    drawing: crystal pulses
+    project: Vibrational relaxation
+  - title: Spin waves in magnetic microstrips
+    text: Spins that lean on their neighbours carry waves without moving charge. Micromagnetic simulations of YIG strips show how those waves disperse when the field points off the symmetric directions.
+    label: Earlier research, Nanomagnetism Group, Colorado State University
+    drawing: spin wave
+    project: Spin wave dispersion
+  - title: Fast reversal of nanomagnets
+    text: A microwave pulse whose frequency slides from +f₀ to −f₀ stays in step with a nanoparticle’s precession and turns it over. This work looks at pulse shape, temperature, and shape anisotropy.
+    label: Earlier research, Spintronics Research Group, Khulna University
+    drawing: nanomagnet
+    project: Cosine chirp reversal
+timeline_heading: Khulna to Colorado to Rhode Island
+timeline:
+  - year: '2016'
+    school: Khulna University
+    place: Khulna, Bangladesh
+    text: B.Sc. and M.Sc. in Physics. Spintronics and magnetization dynamics with Dr. Md. Torikul Islam.
+    drawing: spins
+  - year: '2022'
+    school: Colorado State University
+    place: Fort Collins, Colorado
+    text: M.S. in Physics. Spin waves in the Nanomagnetism Group with Prof. Kristen Buchanan.
+    drawing: spin wave
+  - year: '2024'
+    school: University of Rhode Island
+    place: Kingston, Rhode Island
+    text: Ph.D. in Physics, in progress. Ultrafast vibrational dynamics with Feruz Ganikhanov.
+    drawing: molecules
+papers_heading: Recent papers

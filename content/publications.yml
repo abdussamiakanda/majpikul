@@ -1,0 +1,141 @@
+# Papers, talks and posters
+
+intro: '{journal} journal articles, {review} under review, and {preparation} in preparation, plus conference proceedings and posters.'
+my_names:
+  - M. A. J. Pikul
+  - M. A. Jafar Pikul
+  - Jafar Pikul
+headings:
+  journal: Journal articles
+  review: Under review
+  preparation: In preparation
+  talk: Conference proceedings
+  poster: Posters
+publications:
+  - type: journal
+    year: '2024'
+    title: Thermal effect on microwave pulse driven magnetization switching of Stoner particle
+    authors: S. Chowdhury, M. A. S. Akanda, M. A. J. Pikul, M. T. Islam, Tai Min
+    venue: Physica Scripta
+    details: 99, 015947. Institute of Physics (IF 2.9)
+    doi: 10.1088/1402-4896/ad1706
+    pdf: https://drive.google.com/file/d/1G2E8AmNvuaQtL1W47YhmydvebLyQOkom/view
+  - type: journal
+    year: '2023'
+    title: Role of shape anisotropy on thermal gradient-driven domain wall dynamics in magnetic nanowires
+    authors: M. T. Islam, M. A. S. Akanda, F. Yesmin, M. A. J. Pikul, J. M. T. Islam
+    venue: Modern Physics Letters B
+    details: 37(12), 2350013. World Scientific
+    doi: 10.1142/S0217984923500136
+    pdf: https://drive.google.com/file/d/1tF7cKmAd2dFCNpY-WwiGjLKhV2_SM0Zg/view
+  - type: journal
+    year: '2022'
+    title: Shape anisotropy effect on magnetization reversal induced by linear down chirp pulse
+    authors: Z. K. Juthy, M. A. J. Pikul, M. A. S. Akanda, M. T. Islam
+    venue: 'Physica B: Condensed Matter'
+    details: 630, 413671. Elsevier (IF 2.436)
+    doi: 10.1016/j.physb.2022.413671
+    pdf: https://drive.google.com/file/d/1wpXY6B8SkvnJr83ndUujwlDww7xt7PrA/view
+  - type: journal
+    year: '2021'
+    title: Fast magnetization reversal of a magnetic nanoparticle induced by cosine chirp microwave field pulse
+    authors: M. T. Islam, M. A. S. Akanda, M. A. J. Pikul, X. S. Wang
+    venue: 'Journal of Physics: Condensed Matter'
+    details: 34(10), 105802. Institute of Physics (Q1)
+    doi: 10.1088/1361-648X/ac3f66
+    pdf: https://drive.google.com/file/d/1zXbl6Wbt4sE1V6ukrSsKa8g8CrC8DiEo/view
+  - type: journal
+    year: '2021'
+    title: Thermally assisted magnetization reversal of a magnetic nanoparticle driven by a down-chirp microwave field pulse
+    authors: M. T. Islam, M. A. J. Pikul, X. S. Wang
+    venue: Journal of Magnetism and Magnetic Materials
+    details: 537, 168174. Elsevier (IF 2.993)
+    doi: 10.1016/j.jmmm.2021.168174
+    pdf: https://drive.google.com/file/d/1Qkk5t_RdHt2NUnpyfNi7rMipBygj8rEu/view
+  - type: review
+    year: '2026'
+    title: Localized thermal gradient driven domain wall dynamics in ferromagnetic nanowire
+    authors: M. A. J. Pikul, M. A. S. Akanda, M. T. Islam
+    venue: 'Physica B: Condensed Matter'
+    details: Elsevier
+    arxiv: '2607.12347'
+  - type: preparation
+    year: '2026'
+    title: Simulations of spin waves for an off-angle in-plane magnetic field
+    authors: M. A. Jafar Pikul, Mitchell S. Swyt, Lia Compton, Kristen S. Buchanan
+  - type: preparation
+    year: '2026'
+    title: Low temperature Brillouin light scattering measurement of the interfacial Dzyaloshinskii-Moriya interaction
+    authors: Mitchell S. Swyt, M. A. Jafar Pikul, Lia Compton, Kristen S. Buchanan
+  - type: preparation
+    year: '2026'
+    title: Magnetization switching in spherical magnetic nanoparticles
+    authors: M. Mizanur Rahman, M. A. Jafar Pikul, Mohammad A. Jasem, M. A. S. Akanda, M. T. Islam
+  - type: talk
+    year: '2026'
+    title: Spin wave dispersion relation calculations in a permalloy microstrip
+    authors: S. K. Saha, M. A. J. Pikul, M. A. S. Akanda
+    venue: International Conference on Physics 2026
+    details: Dhaka
+  - type: talk
+    year: '2022'
+    title: Shape anisotropy effect on magnetic domain wall dynamics in nanowires under thermal gradient
+    authors: M. T. Islam, M. A. S. Akanda, F. Yesmin, M. A. J. Pikul, J. M. T. Islam
+    venue: International Conference on STEM and the Fourth Industrial Revolution 2022
+    details: Khulna University, Bangladesh, July 1–3, 2022
+    award: Best Paper Award
+  - type: talk
+    year: '2021'
+    title: Fast magnetization reversal of a magnetic nanoparticle driven by a chirp microwave field pulse at finite temperature
+    authors: M. T. Islam, M. A. J. Pikul, M. A. S. Akanda, X. S. Wang
+    venue: National Conference on Physics 2021
+    details: P13, Bangladesh Physical Society, Dhaka, August 6–7, 2021
+    event: https://bdphso.org
+  - type: talk
+    year: '2021'
+    title: Temperature effect on magnetization reversal of a magnetic nanoparticle driven by a down-chirp microwave field pulse
+    authors: M. A. J. Pikul, M. A. S. Akanda, Z. K. Juthy, M. T. Islam, X. S. Wang
+    venue: International e-Conference on Physics 2021
+    details: P05, University of Dhaka, Bangladesh, July 9–11, 2021
+    event: https://sites.google.com/du.ac.bd/physics2021/home
+  - type: talk
+    year: '2021'
+    title: A strategy of swift magnetization reversal of single domain magnetic nanoparticle
+    authors: M. A. S. Akanda, M. A. J. Pikul, Z. K. Juthy, M. T. Islam, X. S. Wang
+    venue: International e-Conference on Physics 2021
+    details: P05, University of Dhaka, Bangladesh, July 9–11, 2021
+    event: https://sites.google.com/du.ac.bd/physics2021/home
+  - type: talk
+    year: '2021'
+    title: Harnessing Joules heat as a controlling knob in magnetization reversal
+    authors: M. A. J. Pikul
+    venue: Physics Talk 2021
+    details: Fermion Physics Club, Khulna University, Bangladesh, March 7, 2021
+  - type: poster
+    year: '2024'
+    title: Magnetization reversal of a nanoparticle by electric current pulse via spin-orbit torque
+    authors: S. Chowdhury, M. S. Parvez, M. A. S. Akanda, M. A. J. Pikul, M. T. Islam
+    venue: National Conference on Physics for the 21st Century
+    details: Khulna University, Bangladesh, May 18, 2024
+  - type: poster
+    year: '2024'
+    title: Spin waves unleash the potential of next-generation data processing
+    authors: Jafar Pikul, Mitchell Swyt, Lia Compton, Kristen S. Buchanan
+    venue: CSU Demo Day
+    details: Colorado State University, Fort Collins, April 17, 2024
+  - type: poster
+    year: '2023'
+    title: Spin wave dispersion relation calculations using micromagnetic simulations
+    authors: Jafar Pikul, Mitchell Swyt, Lia Compton, Kristen S. Buchanan
+    venue: Graduate Student Showcase
+    details: Colorado State University, Fort Collins, November 15, 2023
+    pdf: https://drive.google.com/file/d/1TsNOQ7qHShzRerdVgNt-LpK0e2HDBYMT/view
+    event: https://wsnet2.colostate.edu/cwis478/GraduateStudentShowcase/Default.aspx
+  - type: poster
+    year: '2021'
+    title: Fast magnetization reversal of a magnetic nanoparticle driven by a down-chirp microwave field pulse at finite temperature
+    authors: M. A. J. Pikul, M. A. S. Akanda, M. T. Islam, X. S. Wang
+    venue: VI International Workshop on Dzyaloshinskii-Moriya Interaction and Exotic Spin Structures (DMI-2021)
+    details: September 6–10, 2021
+    pdf: https://drive.google.com/file/d/1ddIQcFG-qLk_AToFnfbDa7GlYXqNJA1F/view
+    event: https://oiks.pnpi.spb.ru/events/DMI-2021/abstracts

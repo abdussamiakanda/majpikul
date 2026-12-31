@@ -1,0 +1,151 @@
+# Gallery photos, in the order they appear
+
+intro: Labs, classrooms, conferences, and the people in them.
+categories:
+  - Research and talks
+  - Teaching and outreach
+  - Clubs and workshops
+  - Campus and field
+photos:
+  - image: /images/gradshow.webp
+    title: GradShow 2023
+    text: Presenting my poster in GradShow 2023, Colorado State University, November 15, 2023.
+    category: Research and talks
+    description: Md Abu Jafar Pikul in a suit beside a poster on spin wave dispersion relations
+  - image: /images/nanomagnetism-group.webp
+    title: Nanomagnetism Group at CSU
+    text: 'From the left: Prof. Kristen Buchanan, Prof. Carl E. Patton (Emeritus), Byron Fritch, Dr. Mitchell Swyt, Lia Compton, and Md Abu Jafar Pikul (me).'
+    category: Research and talks
+    description: Six members of the Nanomagnetism Group around a wooden table
+  - image: /images/little-shop.webp
+    title: Intern at Little Shop of Physics, CSU
+    text: As a graduate student in the Department of Physics at Colorado State University, I find immense value in participating in the LSOP program. It offers an exceptional opportunity to gain new experiences and engage with young and inquisitive minds. Conducting hands-on experiments and guiding these future scientists energizes me and enhances my understanding of physics.
+    category: Teaching and outreach
+    description: Md Abu Jafar Pikul in a tie-dye Little Shop of Physics shirt under a Welcome to Physics sign
+    link:
+      label: LSOP website
+      url: https://www.lsop.colostate.edu/staff-interns-volunteers
+  - image: /images/open-house.webp
+    title: 29th Annual Open House
+    text: Little Shop of Physics, College of Natural Sciences, Colorado State University.
+    category: Teaching and outreach
+    description: A large group in tie-dye shirts on an auditorium stage
+  - image: /images/frams-patton.webp
+    title: With Professor Carl E. Patton
+    text: A photo with Professor Carl E. Patton (Emeritus), Department of Physics, Colorado State University, from the 9th Front Range Advanced Magnetics Symposium (FRAMS) at the University of Denver on September 16, 2023.
+    category: Research and talks
+    description: Three people with arms around each other at a symposium
+  - image: /images/cam-the-ram.webp
+    title: CAM the Ram!
+    category: Campus and field
+    description: Three people on a green field with a ram wearing a Colorado State blanket
+  - image: /images/students-1.webp
+    title: PH 121 and PH 141 students
+    text: Fall 2022 to Summer 2023.
+    category: Teaching and outreach
+    description: A physics lab class posing together
+  - image: /images/students-2.webp
+    title: PH 121 and PH 141 students
+    text: Fall 2022 to Summer 2023.
+    category: Teaching and outreach
+    description: A physics lab class posing in two rows
+  - image: /images/students-3.webp
+    title: PH 121 and PH 141 students
+    text: Fall 2022 to Summer 2023.
+    category: Teaching and outreach
+    description: A physics lab class posing together near a door
+  - image: /images/students-4.webp
+    title: PH 121 and PH 141 students
+    text: Fall 2022 to Summer 2023.
+    category: Teaching and outreach
+    description: A physics lab class posing between lab benches
+  - image: /images/students-5.webp
+    title: PH 121 and PH 141 students
+    text: Fall 2022 to Summer 2023.
+    category: Teaching and outreach
+    description: A physics class lined up along a whiteboard
+  - image: /images/students-6.webp
+    title: PH 121 and PH 141 students
+    text: Fall 2022 to Summer 2023.
+    category: Teaching and outreach
+    description: A student taking a selfie with the whole class behind
+  - image: /images/ictp-poster.webp
+    title: Spring College on the Physics of Complex Systems
+    text: ICTP, Trieste, Italy.
+    category: Research and talks
+    description: Poster for the ICTP Spring College on the Physics of Complex Systems, 2021
+  - image: /images/ictp-group.webp
+    title: Group project presentation at ICTP
+    text: Trieste, Italy.
+    category: Research and talks
+    description: Video call grid of the group project participants
+  - image: /images/talk-fermion.webp
+    title: Contributed talk, Physics Talk 2021
+    text: Harnessing Joules heat as a controlling knob in magnetization reversal.
+    category: Research and talks
+    description: Poster for Physics Talk 2021 by the Fermion Physics Club
+  - image: /images/talk-dhaka.webp
+    title: Contributed talk
+    category: Research and talks
+    description: Slide on the stochastic LLG equation during an online talk
+  - image: /images/fermion-1.webp
+    title: Fermion Physics Club
+    text: Khulna University.
+    category: Clubs and workshops
+    description: Md Abu Jafar Pikul speaking to a full classroom
+  - image: /images/fermion-2.webp
+    title: Fermion Physics Club
+    text: Khulna University.
+    category: Clubs and workshops
+    description: Selfie with an outdoor study circle under trees
+  - image: /images/fermion-3.webp
+    title: Fermion Physics Club
+    text: Khulna University.
+    category: Clubs and workshops
+    description: Students seated on a low wall under trees
+  - image: /images/fermion-4.webp
+    title: Fermion Physics Club
+    text: Khulna University.
+    category: Clubs and workshops
+    description: Writing on a whiteboard hung outdoors
+  - image: /images/vector-1.webp
+    title: 2nd Workshop on Vector Calculus
+    text: A Story of Curve Space, Community of Physics.
+    category: Clubs and workshops
+    description: Workshop participants posing in a classroom
+  - image: /images/vector-2.webp
+    title: 2nd Workshop on Vector Calculus
+    text: A Story of Curve Space, Community of Physics.
+    category: Clubs and workshops
+    description: A participant receiving a certificate
+  - image: /images/podium-1.webp
+    title: Podium Khulna University
+    category: Clubs and workshops
+    description: Speakers lined up on stage at Talk Master 1.0
+  - image: /images/podium-2.webp
+    title: Podium Khulna University
+    category: Clubs and workshops
+    description: Selfie with a full lecture theatre
+  - image: /images/podium-3.webp
+    title: Podium Khulna University
+    category: Clubs and workshops
+    description: Students forming a circle on a field, seen from above
+  - image: /images/bss-carnival.webp
+    title: Leadership and Innovation Carnival
+    text: Bangladesh Science Society.
+    category: Clubs and workshops
+    description: A large group in an auditorium
+  - image: /images/met-1.webp
+    title: Field work
+    text: Bangladesh Meteorological Department.
+    category: Campus and field
+    description: A group in matching blue shirts on a beach
+  - image: /images/met-2.webp
+    title: Field work
+    text: Bangladesh Meteorological Department.
+    category: Campus and field
+    description: A group seated on the steps of a blue building
+  - image: /images/volleyball.webp
+    title: 5th Volleyball Champion
+    category: Campus and field
+    description: Teammates celebrating with two trophies
